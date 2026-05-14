@@ -1,0 +1,16 @@
+{
+  "welcomeEnabled": true,
+  "goodbyeEnabled": true,
+  "welcomeChannelId": "",
+  "goodbyeChannelId": "",
+  "welcomeTitle": "Bienvenue sur le serveur",
+  "welcomeMessage": "Bienvenue {user} sur {server}. Nous sommes maintenant {count} membres.",
+  "goodbyeTitle": "Au revoir",
+  "goodbyeMessage": "{user} a quitte {server}. Nous sommes maintenant {count} membres.",
+  "welcomeColor": 5793266,
+  "goodbyeColor": 15158332,
+  "showAvatar": true,
+  "showImage": true,
+  "welcomeImageUrl": "",
+  "goodbyeImageUrl": ""
+}

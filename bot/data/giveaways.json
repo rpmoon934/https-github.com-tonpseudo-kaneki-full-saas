@@ -1,0 +1,72 @@
+[
+  {
+    "id": "1778752122775",
+    "guildId": "1160731001455136798",
+    "channelId": "1477123665878585466",
+    "messageId": "1504420187183644692",
+    "prize": "un vip de 3 jours",
+    "winnerCount": 1,
+    "participants": [
+      "852851653699043338"
+    ],
+    "winners": [],
+    "active": true,
+    "createdBy": "852851653699043338",
+    "createdAt": 1778752124650,
+    "endAt": 1778838522775,
+    "noWinnerMessage": "Aucun participant valide.",
+    "updatedAt": 1778752659690
+  },
+  {
+    "id": "1778752180336",
+    "guildId": "1160731001455136798",
+    "channelId": "1477123665878585466",
+    "messageId": "1504420431023706222",
+    "prize": "un vip de 3 jours",
+    "winnerCount": 1,
+    "participants": [],
+    "winners": [],
+    "active": false,
+    "createdBy": "852851653699043338",
+    "createdAt": 1778752181468,
+    "endAt": 1778752210336,
+    "noWinnerMessage": "Aucun participant valide.",
+    "endedAt": 1778752211476
+  },
+  {
+    "id": "1778752519386",
+    "guildId": "1160731001455136798",
+    "channelId": "1477123665878585466",
+    "messageId": "1504421851332345897",
+    "prize": "un vip de 3 jours",
+    "winnerCount": 1,
+    "participants": [],
+    "winners": [],
+    "active": true,
+    "createdBy": "852851653699043338",
+    "createdAt": 1778752520085,
+    "endAt": 1778838919386,
+    "noWinnerMessage": "Aucun participant valide."
+  },
+  {
+    "id": "1778752674122",
+    "guildId": "1160731001455136798",
+    "channelId": "1477123665878585466",
+    "messageId": "1504422499037872200",
+    "prize": "test",
+    "winnerCount": 1,
+    "participants": [
+      "852851653699043338"
+    ],
+    "winners": [
+      "852851653699043338"
+    ],
+    "active": false,
+    "createdBy": "852851653699043338",
+    "createdAt": 1778752674603,
+    "endAt": 1778752704122,
+    "noWinnerMessage": "Aucun participant valide.",
+    "updatedAt": 1778752678145,
+    "endedAt": 1778752704612
+  }
+]

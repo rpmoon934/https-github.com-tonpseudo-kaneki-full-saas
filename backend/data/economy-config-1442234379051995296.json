@@ -1,0 +1,24 @@
+{
+  "moneyPerMessage": 1,
+  "dailyReward": 250,
+  "shopRewards": [
+    {
+      "id": "vip",
+      "name": "VIP Role",
+      "price": 1000,
+      "description": "Role VIP sur le serveur"
+    },
+    {
+      "id": "color",
+      "name": "Color Role",
+      "price": 500,
+      "description": "Role couleur personnalise"
+    },
+    {
+      "id": "box",
+      "name": "Mystery Box",
+      "price": 250,
+      "description": "Recompense surprise"
+    }
+  ]
+}

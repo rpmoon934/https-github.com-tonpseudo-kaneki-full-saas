@@ -1,0 +1,67 @@
+{
+  "ticketCategoryId": "",
+  "panelChannelId": "",
+  "logsChannelId": "",
+  "staffRoleId": "",
+  "panelTitle": "Kaneki Bot - Panel Tickets",
+  "panelDescription": "Selectionne une raison dans le menu ci-dessous pour ouvrir un ticket.",
+  "ticketReasons": [
+    {
+      "id": "legal",
+      "label": "Reprise Legale",
+      "description": "Reprendre une entreprise legale",
+      "emoji": "ðŸ¢",
+      "categoryKey": "support"
+    },
+    {
+      "id": "illegal",
+      "label": "Reprise Illegale",
+      "description": "Reprendre une cite ou organisation",
+      "emoji": "ðŸ”«",
+      "categoryKey": "illegal"
+    },
+    {
+      "id": "staff",
+      "label": "Contact Staff",
+      "description": "Contacter un membre de l equipe",
+      "emoji": "â“",
+      "categoryKey": "staff"
+    },
+    {
+      "id": "apply",
+      "label": "Candidature Staff CM",
+      "description": "Rejoindre l equipe staff ou community manager",
+      "emoji": "ðŸ“¤",
+      "categoryKey": "support"
+    },
+    {
+      "id": "fondation",
+      "label": "Contact Fondation",
+      "description": "Contacter la fondation",
+      "emoji": "ðŸ‘‘",
+      "categoryKey": "support"
+    }
+  ],
+  "ticketCategories": [
+    {
+      "key": "support",
+      "name": "Ticket Support",
+      "categoryId": ""
+    },
+    {
+      "key": "illegal",
+      "name": "Ticket Dossier Illegal",
+      "categoryId": ""
+    },
+    {
+      "key": "staff",
+      "name": "Ticket Plainte Staff / Joueurs",
+      "categoryId": ""
+    },
+    {
+      "key": "boutique",
+      "name": "Ticket Boutique",
+      "categoryId": ""
+    }
+  ]
+}

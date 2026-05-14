@@ -1,0 +1,38 @@
+{
+  "ticketCategoryId": "1397680974384336978",
+  "panelChannelId": "1397680974384336978",
+  "logsChannelId": "1502710207745101854",
+  "staffRoleId": "1313206561644216391",
+  "ticketReasons": [
+    {
+      "id": "legal",
+      "label": "Reprise Legale",
+      "description": "Reprendre une entreprise legale",
+      "emoji": "🏢"
+    },
+    {
+      "id": "illegal",
+      "label": "Reprise Illegale",
+      "description": "Reprendre une cite ou organisation",
+      "emoji": "🔫"
+    },
+    {
+      "id": "staff",
+      "label": "Contact Staff",
+      "description": "Contacter un membre de l equipe",
+      "emoji": "❓"
+    },
+    {
+      "id": "apply",
+      "label": "Candidature Staff CM",
+      "description": "Rejoindre l equipe staff ou community manager",
+      "emoji": "📤"
+    },
+    {
+      "id": "fondation",
+      "label": "Contact Fondation",
+      "description": "Contacter la fondation",
+      "emoji": "👑"
+    }
+  ]
+}

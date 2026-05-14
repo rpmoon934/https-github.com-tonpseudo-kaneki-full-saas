@@ -1,0 +1,16 @@
+﻿{
+  "enabled": true,
+  "logsChannelId": "",
+  "managerRoleId": "",
+  "requiredRoleId": "",
+  "blacklistRoleId": "",
+  "minAccountDays": 0,
+  "embedColor": 5793266,
+  "autoDmWinner": true,
+  "premiumOnly": false,
+  "footer": "Kaneki Giveaway System",
+  "joinMessage": "Participation validee.",
+  "alreadyJoinedMessage": "Tu participes deja a ce giveaway.",
+  "endedMessage": "Ce giveaway est termine.",
+  "noWinnerMessage": "Aucun participant valide."
+}

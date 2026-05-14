@@ -1,0 +1,17 @@
+{
+  "welcomeEnabled": true,
+  "goodbyeEnabled": false,
+  "welcomeChannelId": "1501648756645298317",
+  "goodbyeChannelId": "",
+  "welcomeTitle": "! un nouveau membre ! ",
+  "welcomeMessage": "Bienvenue à toi {user} !\n\nHésite pas à aller Check le règlement",
+  "goodbyeTitle": "Au revoir",
+  "goodbyeMessage": "{user} a quitte {server}. Nous sommes maintenant {count} membres.",
+  "welcomeColor": 5793266,
+  "goodbyeColor": 15158332,
+  "showAvatar": true,
+  "showImage": true,
+  "welcomeImageUrl": "",
+  "goodbyeImageUrl": "",
+  "guildId": "1160731001455136798"
+}

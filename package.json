@@ -1,0 +1,11 @@
+﻿{
+  "name": "kaneki-full-saas",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start:backend": "node backend/server.js",
+    "start:bot": "node bot/index.js",
+    "start:dashboard": "cd dashboard && npm run dev",
+    "install:all": "cd backend && npm install && cd ../bot && npm install && cd ../dashboard && npm install"
+  }
+}

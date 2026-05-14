@@ -1,0 +1,18 @@
+{
+  "xpPerMessage": 8,
+  "xpPerLevel": 100,
+  "rewards": [
+    {
+      "level": 5,
+      "reward": "Role actif"
+    },
+    {
+      "level": 10,
+      "reward": "Role veteran"
+    },
+    {
+      "level": 20,
+      "reward": "Role elite"
+    }
+  ]
+}

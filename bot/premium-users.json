@@ -1,0 +1,88 @@
+{
+  "ownerIds": [],
+  "premiumUsers": [
+    "852851653699043338"
+  ],
+  "adminUsers": [
+    "852851653699043338"
+  ],
+  "totalAccessUsers": [
+    "852851653699043338"
+  ],
+  "premiumGuilds": [
+    "1160731001455136798"
+  ],
+  "licenses": [
+    {
+      "id": "f7cbd2fd-af2e-45b4-8ec6-85d18048e1a4",
+      "key": "KAN-C5FE1611-87F79584",
+      "plan": "premium",
+      "userId": "852851653699043338",
+      "guildId": "1160731001455136798",
+      "active": false,
+      "source": "paypal-manual",
+      "createdAt": 1778746315116,
+      "updatedAt": 1778746324838,
+      "expiresAt": 1781338315116,
+      "maxGuilds": 1
+    },
+    {
+      "id": "7ed833b2-d475-4093-b357-7f39e937fb02",
+      "key": "KAN-7E11A6CB-4090D5F6",
+      "plan": "total",
+      "userId": "852851653699043338",
+      "guildId": "1160731001455136798",
+      "active": true,
+      "source": "paypal-manual",
+      "createdAt": 1778746320500,
+      "updatedAt": 1778746320500,
+      "expiresAt": null,
+      "maxGuilds": 999
+    }
+  ],
+  "subscriptions": [
+    {
+      "userId": "852851653699043338",
+      "guildId": "1160731001455136798",
+      "plan": "premium",
+      "active": true,
+      "source": "paypal-manual",
+      "createdAt": 1778746315116,
+      "updatedAt": 1778746315116,
+      "expiresAt": 1781338315116
+    },
+    {
+      "userId": "852851653699043338",
+      "guildId": "1160731001455136798",
+      "plan": "total",
+      "active": true,
+      "source": "paypal-manual",
+      "createdAt": 1778746320500,
+      "updatedAt": 1778746320500,
+      "expiresAt": null
+    }
+  ],
+  "plans": [
+    {
+      "id": "premium",
+      "name": "Premium",
+      "price": "4.99",
+      "durationDays": 30,
+      "maxGuilds": 1
+    },
+    {
+      "id": "pro",
+      "name": "Premium Pro",
+      "price": "9.99",
+      "durationDays": 30,
+      "maxGuilds": 3
+    },
+    {
+      "id": "total",
+      "name": "Total Access",
+      "price": "19.99",
+      "durationDays": 0,
+      "maxGuilds": 999
+    }
+  ]
+}

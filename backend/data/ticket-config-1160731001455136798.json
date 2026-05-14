@@ -1,0 +1,78 @@
+{
+  "ticketCategoryId": "",
+  "panelChannelId": "1397680974384336978",
+  "logsChannelId": "1504353042215211008",
+  "staffRoleId": "1313206561644216391",
+  "panelTitle": "Assistance pour 🗼District 75 ™ | FivePD",
+  "panelDescription": "Si vous avez besoin d'aide concernant District 75™, veuillez sélectionner une option ci-dessous.",
+  "ticketReasons": [
+    {
+      "id": "legal",
+      "label": "Reprise Legale",
+      "description": "Reprendre une entreprise legale",
+      "emoji": "🏢",
+      "categoryKey": "illegal"
+    },
+    {
+      "id": "illegal",
+      "label": "Reprise Illegale",
+      "description": "Reprendre une cite ou organisation",
+      "emoji": "🔫",
+      "categoryKey": "illegal"
+    },
+    {
+      "id": "staff",
+      "label": "Contact Staff",
+      "description": "Contacter un membre de l equipe",
+      "emoji": "❓",
+      "categoryKey": "support"
+    },
+    {
+      "id": "candidature",
+      "label": "Candidature Staff CM",
+      "description": "Rejoindre l equipe staff ou community manager",
+      "emoji": "📤",
+      "categoryKey": "support"
+    },
+    {
+      "id": "fondation",
+      "label": "Contact Fondation",
+      "description": "Contacter la fondation",
+      "emoji": "👑",
+      "categoryKey": "support"
+    }
+  ],
+  "ticketCategories": [
+    {
+      "key": "support",
+      "name": "Ticket Support",
+      "categoryId": "1496607904243912714"
+    },
+    {
+      "key": "illegal",
+      "name": "Ticket Dossier Illegal",
+      "categoryId": "1496627155004555364"
+    },
+    {
+      "key": "staff",
+      "name": "Ticket Plainte Staff / Joueurs",
+      "categoryId": "1496608552637304862"
+    },
+    {
+      "key": "boutique",
+      "name": "Ticket Boutique",
+      "categoryId": "1496608242141237249"
+    },
+    {
+      "key": "legal",
+      "name": "Ticket Dossier legal",
+      "categoryId": "1504352130339700846"
+    },
+    {
+      "key": "candidature",
+      "name": "Ticket Dossier Staff",
+      "categoryId": "1504357356686016532"
+    }
+  ],
+  "guildId": "1160731001455136798"
+}

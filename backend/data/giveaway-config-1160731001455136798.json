@@ -1,0 +1,17 @@
+{
+  "enabled": true,
+  "logsChannelId": "",
+  "managerRoleId": "1494444997360091149",
+  "requiredRoleId": "1313206580673773598",
+  "blacklistRoleId": "",
+  "minAccountDays": 0,
+  "embedColor": 5793266,
+  "autoDmWinner": true,
+  "premiumOnly": false,
+  "footer": "Giveaway District75",
+  "joinMessage": "Participation validee.",
+  "alreadyJoinedMessage": "Tu participes deja a ce giveaway.",
+  "endedMessage": "Ce giveaway est termine.",
+  "noWinnerMessage": "Aucun participant valide.",
+  "guildId": "1160731001455136798"
+}

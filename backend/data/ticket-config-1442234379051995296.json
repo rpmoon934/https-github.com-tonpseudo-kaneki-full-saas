@@ -1,0 +1,40 @@
+{
+  "ticketCategoryId": "",
+  "panelChannelId": "",
+  "logsChannelId": "",
+  "staffRoleId": "",
+  "panelTitle": "Kaneki Bot - Panel Tickets",
+  "panelDescription": "Selectionne une raison dans le menu ci-dessous pour ouvrir un ticket.",
+  "ticketReasons": [
+    {
+      "id": "legal",
+      "label": "Reprise Legale",
+      "description": "Reprendre une entreprise legale",
+      "emoji": "ðŸ¢"
+    },
+    {
+      "id": "illegal",
+      "label": "Reprise Illegale",
+      "description": "Reprendre une cite ou organisation",
+      "emoji": "ðŸ”«"
+    },
+    {
+      "id": "staff",
+      "label": "Contact Staff",
+      "description": "Contacter un membre de l equipe",
+      "emoji": "â“"
+    },
+    {
+      "id": "apply",
+      "label": "Candidature Staff CM",
+      "description": "Rejoindre l equipe staff ou community manager",
+      "emoji": "ðŸ“¤"
+    },
+    {
+      "id": "fondation",
+      "label": "Contact Fondation",
+      "description": "Contacter la fondation",
+      "emoji": "ðŸ‘‘"
+    }
+  ]
+}
