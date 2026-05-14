@@ -1,0 +1,52 @@
+﻿services:
+  - type: web
+    name: kaneki-backend
+    env: node
+    rootDir: backend
+    buildCommand: npm install
+    startCommand: node server.js
+    envVars:
+      - key: PORT
+        value: 3001
+      - key: SESSION_SECRET
+        sync: false
+      - key: CLIENT_PORTAL_SECRET
+        sync: false
+      - key: PREMIUM_OWNER_ID
+        value: 852851653699043338
+      - key: PAYPAL_LINK
+        value: https://www.paypal.com/paypalme/StShop461
+      - key: PAYPAL_USERNAME
+        value: kanekisk
+      - key: FRONTEND_URL
+        sync: false
+      - key: CLIENT_PORTAL_URL
+        sync: false
+      - key: DISCORD_CLIENT_ID
+        sync: false
+      - key: DISCORD_CLIENT_SECRET
+        sync: false
+      - key: DISCORD_CALLBACK_URL
+        sync: false
+      - key: BOT_TOKEN
+        sync: false
+      - key: CLIENT_ID
+        sync: false
+      - key: GUILD_ID
+        sync: false
+
+  - type: worker
+    name: kaneki-bot
+    env: node
+    rootDir: bot
+    buildCommand: npm install
+    startCommand: node index.js
+    envVars:
+      - key: BOT_TOKEN
+        sync: false
+      - key: CLIENT_ID
+        sync: false
+      - key: GUILD_ID
+        sync: false
+      - key: PREMIUM_OWNER_ID
+        value: 852851653699043338
